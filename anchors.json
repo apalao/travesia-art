@@ -1,0 +1,713 @@
+{
+  "version": 2,
+  "coordinateSpace": "Native 512x512 island pixels; multiply by islandScale when compositing.",
+  "shadowColor": "#2a2350",
+  "islands": {
+    "body_meadow_01_v1": {
+      "file": "islands/body_meadow_01_v1.webp",
+      "size": [
+        512,
+        512
+      ],
+      "rimY": 163,
+      "landmarkAnchor": [
+        250,
+        200
+      ],
+      "maxFootprintW": 245,
+      "propSlots": [
+        [
+          368,
+          218
+        ]
+      ],
+      "waterfallZone": [
+        30,
+        150,
+        145,
+        330
+      ],
+      "bbox": [
+        16,
+        30,
+        495,
+        480
+      ],
+      "rimEdges": [
+        16,
+        495
+      ]
+    },
+    "body_shore_01_v1": {
+      "file": "islands/body_shore_01_v1.webp",
+      "size": [
+        512,
+        512
+      ],
+      "rimY": 182,
+      "landmarkAnchor": [
+        262,
+        216
+      ],
+      "maxFootprintW": 235,
+      "propSlots": [
+        [
+          374,
+          228
+        ]
+      ],
+      "waterfallZone": [
+        30,
+        165,
+        235,
+        335
+      ],
+      "bbox": [
+        16,
+        45,
+        495,
+        466
+      ],
+      "rimEdges": [
+        16,
+        494
+      ]
+    },
+    "body_stone-town_01_v1": {
+      "file": "islands/body_stone-town_01_v1.webp",
+      "size": [
+        512,
+        512
+      ],
+      "rimY": 192,
+      "landmarkAnchor": [
+        256,
+        224
+      ],
+      "maxFootprintW": 245,
+      "propSlots": [
+        [
+          374,
+          236
+        ]
+      ],
+      "waterfallZone": [
+        25,
+        180,
+        125,
+        355
+      ],
+      "bbox": [
+        16,
+        36,
+        495,
+        474
+      ],
+      "rimEdges": [
+        16,
+        495
+      ]
+    },
+    "body_woodland_01_v1": {
+      "file": "islands/body_woodland_01_v1.webp",
+      "size": [
+        512,
+        512
+      ],
+      "rimY": 208,
+      "landmarkAnchor": [
+        256,
+        240
+      ],
+      "maxFootprintW": 235,
+      "propSlots": [
+        [
+          372,
+          250
+        ]
+      ],
+      "waterfallZone": [
+        30,
+        195,
+        140,
+        375
+      ],
+      "bbox": [
+        22,
+        16,
+        488,
+        495
+      ],
+      "rimEdges": [
+        22,
+        488
+      ]
+    }
+  },
+  "landmarks": {
+    "lm_amphitheater-stage_01_v1": {
+      "width": 512,
+      "height": 497,
+      "bbox": [
+        17,
+        16,
+        494,
+        480
+      ],
+      "footCx": 267.5,
+      "footY": 480,
+      "footW": 387,
+      "file": "landmarks/lm_amphitheater-stage_01_v1.webp",
+      "nativeScaleOnIsland": 0.594
+    },
+    "lm_house_01_v1": {
+      "width": 454,
+      "height": 512,
+      "bbox": [
+        16,
+        16,
+        437,
+        495
+      ],
+      "footCx": 224.5,
+      "footY": 495,
+      "footW": 295,
+      "file": "landmarks/lm_house_01_v1.webp",
+      "nativeScaleOnIsland": 0.72
+    },
+    "lm_hut_01_v1": {
+      "width": 484,
+      "height": 512,
+      "bbox": [
+        16,
+        16,
+        467,
+        495
+      ],
+      "footCx": 236.5,
+      "footY": 495,
+      "footW": 301,
+      "file": "landmarks/lm_hut_01_v1.webp",
+      "nativeScaleOnIsland": 0.72
+    },
+    "lm_media-plaza_01_v1": {
+      "width": 413,
+      "height": 512,
+      "bbox": [
+        16,
+        16,
+        394,
+        495
+      ],
+      "footCx": 202.5,
+      "footY": 495,
+      "footW": 299,
+      "file": "landmarks/lm_media-plaza_01_v1.webp",
+      "nativeScaleOnIsland": 0.72
+    },
+    "lm_monument_01_v1": {
+      "width": 355,
+      "height": 512,
+      "bbox": [
+        16,
+        16,
+        326,
+        495
+      ],
+      "footCx": 186.0,
+      "footY": 495,
+      "footW": 276,
+      "file": "landmarks/lm_monument_01_v1.webp",
+      "nativeScaleOnIsland": 0.72
+    },
+    "lm_storybook-library_01_v1": {
+      "width": 448,
+      "height": 512,
+      "bbox": [
+        17,
+        17,
+        430,
+        495
+      ],
+      "footCx": 230.0,
+      "footY": 495,
+      "footW": 352,
+      "file": "landmarks/lm_storybook-library_01_v1.webp",
+      "nativeScaleOnIsland": 0.653
+    },
+    "lm_tower_01_v1": {
+      "width": 332,
+      "height": 512,
+      "bbox": [
+        25,
+        16,
+        300,
+        495
+      ],
+      "footCx": 165.5,
+      "footY": 495,
+      "footW": 269,
+      "file": "landmarks/lm_tower_01_v1.webp",
+      "nativeScaleOnIsland": 0.72
+    }
+  },
+  "props": {
+    "pr_neutral_01_v1": {
+      "width": 256,
+      "height": 209,
+      "bbox": [
+        8,
+        8,
+        242,
+        200
+      ],
+      "footCx": 211.5,
+      "footY": 200,
+      "footW": 61,
+      "file": "props/pr_neutral_01_v1.webp",
+      "nativeScaleOnIsland": 0.479
+    },
+    "pr_neutral_02_v1": {
+      "width": 191,
+      "height": 256,
+      "bbox": [
+        8,
+        8,
+        179,
+        244
+      ],
+      "footCx": 158.0,
+      "footY": 244,
+      "footW": 42,
+      "file": "props/pr_neutral_02_v1.webp",
+      "nativeScaleOnIsland": 0.39
+    },
+    "pr_neutral_03_v1": {
+      "width": 212,
+      "height": 256,
+      "bbox": [
+        8,
+        8,
+        203,
+        247
+      ],
+      "footCx": 98.0,
+      "footY": 247,
+      "footW": 58,
+      "file": "props/pr_neutral_03_v1.webp",
+      "nativeScaleOnIsland": 0.385
+    },
+    "pr_neutral_04_v1": {
+      "width": 176,
+      "height": 256,
+      "bbox": [
+        8,
+        8,
+        167,
+        247
+      ],
+      "footCx": 92.5,
+      "footY": 247,
+      "footW": 131,
+      "file": "props/pr_neutral_04_v1.webp",
+      "nativeScaleOnIsland": 0.385
+    },
+    "pr_neutral_05_v1": {
+      "width": 198,
+      "height": 256,
+      "bbox": [
+        10,
+        8,
+        186,
+        247
+      ],
+      "footCx": 100.0,
+      "footY": 247,
+      "footW": 172,
+      "file": "props/pr_neutral_05_v1.webp",
+      "nativeScaleOnIsland": 0.385
+    },
+    "pr_neutral_06_v1": {
+      "width": 189,
+      "height": 256,
+      "bbox": [
+        8,
+        8,
+        180,
+        245
+      ],
+      "footCx": 156.0,
+      "footY": 245,
+      "footW": 24,
+      "file": "props/pr_neutral_06_v1.webp",
+      "nativeScaleOnIsland": 0.388
+    },
+    "pr_neutral_07_v1": {
+      "width": 256,
+      "height": 220,
+      "bbox": [
+        9,
+        9,
+        245,
+        209
+      ],
+      "footCx": 131.0,
+      "footY": 209,
+      "footW": 192,
+      "file": "props/pr_neutral_07_v1.webp",
+      "nativeScaleOnIsland": 0.46
+    },
+    "pr_neutral_08_v1": {
+      "width": 256,
+      "height": 164,
+      "bbox": [
+        8,
+        8,
+        247,
+        155
+      ],
+      "footCx": 157.5,
+      "footY": 155,
+      "footW": 179,
+      "file": "props/pr_neutral_08_v1.webp",
+      "nativeScaleOnIsland": 0.626
+    }
+  },
+  "connectors": {
+    "conn_bridge_01_v1": {
+      "width": 224,
+      "height": 72,
+      "bbox": [
+        0,
+        27,
+        223,
+        65
+      ],
+      "footCx": 116.0,
+      "footY": 65,
+      "footW": 160,
+      "file": "connectors/conn_bridge_01_v1.webp",
+      "deckY": 28
+    },
+    "conn_cloud-bank_01_v1": {
+      "width": 1280,
+      "height": 256,
+      "bbox": [
+        0,
+        8,
+        1279,
+        255
+      ],
+      "footCx": 639.5,
+      "footY": 255,
+      "footW": 1279,
+      "file": "connectors/conn_cloud-bank_01_v1.webp"
+    },
+    "conn_cloud-puff_01_v1": {
+      "width": 512,
+      "height": 256,
+      "bbox": [
+        86,
+        17,
+        424,
+        238
+      ],
+      "footCx": 270.0,
+      "footY": 238,
+      "footW": 218,
+      "file": "connectors/conn_cloud-puff_01_v1.webp"
+    },
+    "conn_waterfall_01_v1": {
+      "width": 128,
+      "height": 256,
+      "bbox": [
+        35,
+        0,
+        92,
+        245
+      ],
+      "footCx": 66.5,
+      "footY": 245,
+      "footW": 41,
+      "file": "connectors/conn_waterfall_01_v1.webp"
+    }
+  },
+  "seasons": {
+    "spring": {
+      "tint": "se_spring_tint_01_v1",
+      "weather": "se_spring_wx_01_v1",
+      "foliage": "se_spring_fol_01_v1",
+      "props": [
+        "se_spring_pr_01_v1",
+        "se_spring_pr_02_v1"
+      ],
+      "pieces": {
+        "se_spring_pr_01_v1": {
+          "width": 229,
+          "height": 256,
+          "bbox": [
+            9,
+            8,
+            220,
+            247
+          ],
+          "footCx": 124.0,
+          "footY": 247,
+          "footW": 61,
+          "file": "seasons/se_spring_pr_01_v1.webp",
+          "nativeScaleOnIsland": 0.383
+        },
+        "se_spring_pr_02_v1": {
+          "width": 256,
+          "height": 197,
+          "bbox": [
+            8,
+            8,
+            247,
+            188
+          ],
+          "footCx": 128.0,
+          "footY": 188,
+          "footW": 65,
+          "file": "seasons/se_spring_pr_02_v1.webp",
+          "nativeScaleOnIsland": 0.458
+        },
+        "se_spring_fol_01_v1": {
+          "width": 512,
+          "height": 512,
+          "file": "seasons/se_spring_fol_01_v1.webp",
+          "replaces": "body_woodland_01_v1"
+        },
+        "se_spring_wx_01_v1": {
+          "width": 512,
+          "height": 512,
+          "file": "seasons/se_spring_wx_01_v1.webp",
+          "tile": 2
+        },
+        "se_spring_tint_01_v1": {
+          "width": 960,
+          "height": 540,
+          "file": "seasons/se_spring_tint_01_v1.webp"
+        }
+      }
+    }
+  },
+  "overview": {
+    "designSize": [
+      1280,
+      720
+    ],
+    "islandScale": 0.4,
+    "rimLineY": 372,
+    "slotCentersPct": [
+      9.8,
+      25.9,
+      43.0,
+      58.6,
+      74.7,
+      90.3
+    ],
+    "bridge": {
+      "overlapPx": 12,
+      "deckDropPx": 4,
+      "file": "conn_bridge_01_v1"
+    },
+    "cloudBank": {
+      "file": "conn_cloud-bank_01_v1",
+      "anchor": "bottom"
+    },
+    "puffFile": "conn_cloud-puff_01_v1",
+    "puffs": [
+      {
+        "x": 250,
+        "y": 95,
+        "scale": 0.55,
+        "mirror": false,
+        "alpha": 1.0,
+        "front": false
+      },
+      {
+        "x": 760,
+        "y": 70,
+        "scale": 0.42,
+        "mirror": true,
+        "alpha": 1.0,
+        "front": false
+      },
+      {
+        "x": 1180,
+        "y": 80,
+        "scale": 0.36,
+        "mirror": false,
+        "alpha": 1.0,
+        "front": false
+      },
+      {
+        "x": 40,
+        "y": 420,
+        "scale": 0.4,
+        "mirror": true,
+        "alpha": 0.9,
+        "front": false
+      },
+      {
+        "x": 1230,
+        "y": 600,
+        "scale": 0.42,
+        "mirror": true,
+        "alpha": 1.0,
+        "front": true
+      },
+      {
+        "x": 60,
+        "y": 640,
+        "scale": 0.36,
+        "mirror": false,
+        "alpha": 1.0,
+        "front": true
+      }
+    ],
+    "shadow": {
+      "landmarkRx": 0.55,
+      "propRx": 0.6,
+      "ry": 0.28,
+      "alpha": 0.3
+    }
+  },
+  "themes": {
+    "sky-meadow": {
+      "id": "sky-meadow",
+      "kind": "phase2a",
+      "name": {
+        "en": "Sky Meadow",
+        "es": "Pradera del Cielo"
+      },
+      "base": "body_meadow_01_v1",
+      "landmarks": [
+        "lm_hut_01_v1"
+      ],
+      "props": [
+        "pr_neutral_03_v1",
+        "pr_neutral_07_v1",
+        "pr_neutral_08_v1"
+      ],
+      "sky": "sky_cool_01_v1",
+      "backdrop": "bd_sky-meadow_01_v1"
+    },
+    "home-village": {
+      "id": "home-village",
+      "kind": "phase2a",
+      "name": {
+        "en": "Home Village",
+        "es": "Aldea del Hogar"
+      },
+      "base": "body_shore_01_v1",
+      "landmarks": [
+        "lm_house_01_v1"
+      ],
+      "props": [
+        "pr_neutral_05_v1",
+        "pr_neutral_08_v1",
+        "pr_neutral_03_v1"
+      ],
+      "sky": "sky_warm_01_v1",
+      "backdrop": "bd_home-village_01_v1"
+    },
+    "food-market": {
+      "id": "food-market",
+      "kind": "phase2a",
+      "name": {
+        "en": "Food Market",
+        "es": "Mercado de Comida"
+      },
+      "base": "body_stone-town_01_v1",
+      "landmarks": [
+        "lm_hut_01_v1"
+      ],
+      "props": [
+        "pr_neutral_05_v1",
+        "pr_neutral_06_v1",
+        "pr_neutral_02_v1"
+      ],
+      "sky": "sky_warm_01_v1",
+      "backdrop": "bd_food-market_01_v1"
+    },
+    "festival-plaza": {
+      "id": "festival-plaza",
+      "kind": "phase2a",
+      "name": {
+        "en": "Festival Plaza",
+        "es": "Plaza del Festival"
+      },
+      "base": "body_woodland_01_v1",
+      "landmarks": [
+        "lm_monument_01_v1"
+      ],
+      "props": [
+        "pr_neutral_06_v1",
+        "pr_neutral_02_v1",
+        "pr_neutral_07_v1"
+      ],
+      "sky": "sky_sunset_01_v1",
+      "backdrop": "bd_festival-plaza_01_v1"
+    },
+    "storybook-library": {
+      "id": "storybook-library",
+      "kind": "langlit",
+      "name": {
+        "en": "Storybook Library",
+        "es": "Biblioteca de Cuentos"
+      },
+      "base": "body_meadow_01_v1",
+      "landmarks": [
+        "lm_storybook-library_01_v1"
+      ],
+      "props": [
+        "pr_neutral_01_v1",
+        "pr_neutral_04_v1",
+        "pr_neutral_03_v1"
+      ],
+      "sky": "sky_warm_01_v1",
+      "backdrop": "bd_storybook-library_01_v1"
+    },
+    "amphitheater-stage": {
+      "id": "amphitheater-stage",
+      "kind": "langlit",
+      "name": {
+        "en": "Amphitheater Stage",
+        "es": "Escenario del Anfiteatro"
+      },
+      "base": "body_stone-town_01_v1",
+      "landmarks": [
+        "lm_amphitheater-stage_01_v1"
+      ],
+      "props": [
+        "pr_neutral_06_v1",
+        "pr_neutral_02_v1",
+        "pr_neutral_04_v1"
+      ],
+      "sky": "sky_sunset_01_v1",
+      "backdrop": "bd_amphitheater-stage_01_v1"
+    },
+    "media-plaza": {
+      "id": "media-plaza",
+      "kind": "langlit",
+      "name": {
+        "en": "Media Plaza",
+        "es": "Plaza de Medios"
+      },
+      "base": "body_shore_01_v1",
+      "landmarks": [
+        "lm_media-plaza_01_v1"
+      ],
+      "props": [
+        "pr_neutral_03_v1",
+        "pr_neutral_07_v1",
+        "pr_neutral_08_v1"
+      ],
+      "sky": "sky_cool_01_v1",
+      "backdrop": "bd_media-plaza_01_v1"
+    }
+  },
+  "versionNote": "v2 (2026-12-20) is v1 plus additive fields only: islands[*].bbox/rimEdges, seasons, overview, themes. Every v1 value is unchanged."
+}

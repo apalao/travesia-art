@@ -1,0 +1,302 @@
+{
+  "set": "MonLernu character cards 01-12",
+  "status": "staged in the art repo (cards/), not yet wired to a live app build",
+  "canvas": "512x720 transparent WebP, no baked text (names, numbers, rarity pills and lore are live HTML)",
+  "shared_back": "card_back_base.webp",
+  "characters": [
+    {
+      "id": "cairn",
+      "number": "01",
+      "name": "Cairn",
+      "rarity": "bronze",
+      "rarity_label_es": "Bronce",
+      "island_theme": {
+        "en": "Sky Meadow",
+        "es": "Pradera del Cielo"
+      },
+      "role": {
+        "en": "Moss-Stone Spirit",
+        "es": "Espíritu de musgo y piedra"
+      },
+      "lore": {
+        "en": "Cairn tends the mossy ledges of the Sky Meadow and waves to every traveler who stops among the wildflowers.",
+        "es": "Cairn cuida los salientes musgosos de la Pradera del Cielo y saluda a cada viajero que se detiene entre las flores silvestres."
+      },
+      "files": {
+        "front": "card_01_cairn_bronze.webp",
+        "silhouette": "sil_01_cairn.webp",
+        "back": "card_back_base.webp"
+      }
+    },
+    {
+      "id": "zephyr",
+      "number": "02",
+      "name": "Zephyr",
+      "rarity": "silver",
+      "rarity_label_es": "Plata",
+      "island_theme": {
+        "en": "Sky Currents",
+        "es": "Corrientes del Cielo"
+      },
+      "role": {
+        "en": "Cloud-Drifter Spirit",
+        "es": "Espíritu de las nubes"
+      },
+      "lore": {
+        "en": "Zephyr rides the high winds between the islands, and its mist ribbons show young explorers the safest way across.",
+        "es": "Zephyr surca los vientos altos entre las islas, y sus cintas de niebla muestran a los jóvenes exploradores el camino más seguro."
+      },
+      "files": {
+        "front": "card_02_zephyr_silver.webp",
+        "silhouette": "sil_02_zephyr.webp",
+        "back": "card_back_base.webp"
+      }
+    },
+    {
+      "id": "lumina",
+      "number": "03",
+      "name": "Lumina",
+      "rarity": "silver",
+      "rarity_label_es": "Plata",
+      "island_theme": {
+        "en": "Woodland Dusk",
+        "es": "Bosque al Anochecer"
+      },
+      "role": {
+        "en": "Lantern Wisp-Sprite",
+        "es": "Duende del farol"
+      },
+      "lore": {
+        "en": "At dusk, Lumina lights its little lantern above the woodland and guides lost friends safely home.",
+        "es": "Al anochecer, Lumina enciende su pequeño farol sobre el bosque y guía a casa a los amigos perdidos."
+      },
+      "files": {
+        "front": "card_03_lumina_silver.webp",
+        "silhouette": "sil_03_lumina.webp",
+        "back": "card_back_base.webp"
+      }
+    },
+    {
+      "id": "cascada",
+      "number": "04",
+      "name": "Cascada",
+      "rarity": "gold",
+      "rarity_label_es": "Oro",
+      "island_theme": {
+        "en": "Island Falls",
+        "es": "Cascadas de la Isla"
+      },
+      "role": {
+        "en": "Waterfall Guardian",
+        "es": "Guardián de las cascadas"
+      },
+      "lore": {
+        "en": "Born where island streams spill into the clouds, Cascada watches over quiet travelers and cheers from the waterfalls.",
+        "es": "Nace donde los arroyos de la isla caen hacia las nubes, Cascada protege a los viajeros y los anima desde las cascadas."
+      },
+      "files": {
+        "front": "card_04_cascada_gold.webp",
+        "silhouette": "sil_04_cascada.webp",
+        "back": "card_back_base.webp"
+      }
+    },
+    {
+      "id": "bramble",
+      "number": "05",
+      "name": "Bramble",
+      "rarity": "bronze",
+      "rarity_label_es": "Bronce",
+      "island_theme": {
+        "en": "Sunlit Shore",
+        "es": "Orilla Soleada"
+      },
+      "role": {
+        "en": "Crystal-Shell Spirit",
+        "es": "Espíritu del caparazón de cristal"
+      },
+      "lore": {
+        "en": "Bramble carries a tiny blooming garden and a glowing crystal on its shell, and naps beside the turquoise pools.",
+        "es": "Bramble lleva un pequeño jardín florido y un cristal brillante en su caparazón, y duerme junto a las pozas turquesas."
+      },
+      "files": {
+        "front": "card_05_bramble_bronze.webp",
+        "silhouette": "sil_05_bramble.webp",
+        "back": "card_back_base.webp"
+      }
+    },
+    {
+      "id": "solstice",
+      "number": "06",
+      "name": "Solstice",
+      "rarity": "gold",
+      "rarity_label_es": "Oro",
+      "island_theme": {
+        "en": "Sky Horizon",
+        "es": "Horizonte del Cielo"
+      },
+      "role": {
+        "en": "Celestial Sky-Whale",
+        "es": "Ballena celeste del cielo"
+      },
+      "lore": {
+        "en": "Solstice glides along the sky horizon with a tiny lantern garden on its back, lighting the way for the islands at dusk.",
+        "es": "Solstice surca el horizonte del cielo con un pequeño jardín de faroles en su lomo e ilumina el camino de las islas al anochecer."
+      },
+      "files": {
+        "front": "card_06_solstice_gold.webp",
+        "silhouette": "sil_06_solstice.webp",
+        "back": "card_back_base.webp"
+      }
+    },
+    {
+      "id": "terra",
+      "number": "07",
+      "name": "Terra",
+      "rarity": "bronze",
+      "rarity_label_es": "Bronce",
+      "island_theme": {
+        "en": "Canyon Terrace",
+        "es": "Terraza del Cañón"
+      },
+      "role": {
+        "en": "Terracotta Fox-Golem",
+        "es": "Zorro gólem de terracota"
+      },
+      "lore": {
+        "en": "Terra naps on the warm canyon terraces, and the turquoise runes on its chest glow softly whenever a friend finds a new path.",
+        "es": "Terra descansa en las terrazas cálidas del cañón, y las runas turquesas de su pecho brillan suavemente cuando un amigo encuentra un nuevo camino."
+      },
+      "files": {
+        "front": "card_07_terra_bronze.webp",
+        "silhouette": "sil_07_terra.webp",
+        "back": "card_back_base.webp"
+      }
+    },
+    {
+      "id": "quill",
+      "number": "08",
+      "name": "Quill",
+      "rarity": "bronze",
+      "rarity_label_es": "Bronce",
+      "island_theme": {
+        "en": "Storybook Grove",
+        "es": "Arboleda de los Cuentos"
+      },
+      "role": {
+        "en": "Leaf-Plumed Hedgehog Spirit",
+        "es": "Espíritu erizo de púas de hoja"
+      },
+      "lore": {
+        "en": "Quill keeps the stories of the Storybook Grove in its glowing leaf quills and shares a new tale with every visitor.",
+        "es": "Quill guarda los cuentos de la Arboleda de los Cuentos en sus púas de hoja luminosas y comparte un relato nuevo con cada visitante."
+      },
+      "files": {
+        "front": "card_08_quill_bronze.webp",
+        "silhouette": "sil_08_quill.webp",
+        "back": "card_back_base.webp"
+      }
+    },
+    {
+      "id": "ripple",
+      "number": "09",
+      "name": "Ripple",
+      "rarity": "bronze",
+      "rarity_label_es": "Bronce",
+      "island_theme": {
+        "en": "Lagoon Arch",
+        "es": "Arco de la Laguna"
+      },
+      "role": {
+        "en": "Water-Drop Axolotl Spirit",
+        "es": "Espíritu ajolote de gotas de agua"
+      },
+      "lore": {
+        "en": "Ripple perches on the mossy Lagoon Arch, and the droplets circling around it chime like tiny bells over the quiet water.",
+        "es": "Ripple se posa en el Arco de la Laguna cubierto de musgo, y las gotas que giran a su alrededor suenan como pequeñas campanas sobre el agua tranquila."
+      },
+      "files": {
+        "front": "card_09_ripple_bronze.webp",
+        "silhouette": "sil_09_ripple.webp",
+        "back": "card_back_base.webp"
+      }
+    },
+    {
+      "id": "ember",
+      "number": "10",
+      "name": "Ember",
+      "rarity": "bronze",
+      "rarity_label_es": "Bronce",
+      "island_theme": {
+        "en": "Lantern Ridge",
+        "es": "Cresta de los Faroles"
+      },
+      "role": {
+        "en": "Sunstone Red Panda Spirit",
+        "es": "Espíritu panda rojo de piedra solar"
+      },
+      "lore": {
+        "en": "At golden hour, Ember curls up on the warm stones of Lantern Ridge, and the little lantern by its tail glows for tired travelers.",
+        "es": "A la hora dorada, Ember se acurruca en las piedras cálidas de la Cresta de los Faroles, y el pequeño farol junto a su cola brilla para los viajeros cansados."
+      },
+      "files": {
+        "front": "card_10_ember_bronze.webp",
+        "silhouette": "sil_10_ember.webp",
+        "back": "card_back_base.webp"
+      }
+    },
+    {
+      "id": "lyra",
+      "number": "11",
+      "name": "Lyra",
+      "rarity": "silver",
+      "rarity_label_es": "Plata",
+      "island_theme": {
+        "en": "Windchime Spire",
+        "es": "Aguja de los Carillones"
+      },
+      "role": {
+        "en": "Song-Crystal Sky Crane",
+        "es": "Grulla celeste de cristal cantor"
+      },
+      "lore": {
+        "en": "Lyra glides past the arches of the Windchime Spire, and its golden feather chimes sing softly on the evening breeze.",
+        "es": "Lyra planea junto a los arcos de la Aguja de los Carillones, y sus plumas de campanillas doradas cantan suavemente con la brisa del atardecer."
+      },
+      "files": {
+        "front": "card_11_lyra_silver.webp",
+        "silhouette": "sil_11_lyra.webp",
+        "back": "card_back_base.webp"
+      }
+    },
+    {
+      "id": "vesper",
+      "number": "12",
+      "name": "Vesper",
+      "rarity": "silver",
+      "rarity_label_es": "Plata",
+      "island_theme": {
+        "en": "Compass Peak",
+        "es": "Pico de la Brújula"
+      },
+      "role": {
+        "en": "Star-Stone Cloud Lynx",
+        "es": "Lince de nube de piedra estelar"
+      },
+      "lore": {
+        "en": "From Compass Peak, Vesper reads the stars with its floating brass rings and helps night travelers find their way between the islands.",
+        "es": "Desde el Pico de la Brújula, Vesper lee las estrellas con sus anillos de latón flotantes y ayuda a los viajeros nocturnos a encontrar su camino entre las islas."
+      },
+      "files": {
+        "front": "card_12_vesper_silver.webp",
+        "silhouette": "sil_12_vesper.webp",
+        "back": "card_back_base.webp"
+      }
+    }
+  ],
+  "base": "cards/",
+  "rarity_map": {
+    "bronze": "Bronce",
+    "silver": "Plata",
+    "gold": "Oro"
+  }
+}
