@@ -592,7 +592,46 @@
         "pr_neutral_08_v1"
       ],
       "sky": "sky_cool_01_v1",
-      "backdrop": "bd_sky-meadow_01_v1"
+      "backdrop": "bd_sky-meadow_01_v1",
+      "sequence": [
+        {
+          "base": "body_meadow_01_v1",
+          "landmark": "lm_hut_01_v1",
+          "prop": "pr_neutral_03_v1"
+        },
+        {
+          "base": "body_woodland_01_v1",
+          "landmark": "lm_tower_01_v1",
+          "prop": "pr_neutral_07_v1"
+        },
+        {
+          "base": "body_shore_01_v1",
+          "landmark": "lm_house_01_v1",
+          "prop": "pr_neutral_08_v1"
+        },
+        {
+          "base": "body_stone-town_01_v1",
+          "landmark": "lm_monument_01_v1",
+          "prop": "pr_neutral_03_v1"
+        },
+        {
+          "base": "body_woodland_01_v1",
+          "landmark": "lm_hut_01_v1",
+          "prop": "pr_neutral_07_v1"
+        },
+        {
+          "base": "body_shore_01_v1",
+          "landmark": "lm_hut_01_v1",
+          "prop": "pr_neutral_08_v1"
+        }
+      ],
+      "signature": {
+        "landmark": "lm_hut_01_v1",
+        "stops": [
+          1,
+          6
+        ]
+      }
     },
     "home-village": {
       "id": "home-village",
@@ -611,7 +650,46 @@
         "pr_neutral_03_v1"
       ],
       "sky": "sky_warm_01_v1",
-      "backdrop": "bd_home-village_01_v1"
+      "backdrop": "bd_home-village_01_v1",
+      "sequence": [
+        {
+          "base": "body_shore_01_v1",
+          "landmark": "lm_house_01_v1",
+          "prop": "pr_neutral_05_v1"
+        },
+        {
+          "base": "body_meadow_01_v1",
+          "landmark": "lm_hut_01_v1",
+          "prop": "pr_neutral_08_v1"
+        },
+        {
+          "base": "body_stone-town_01_v1",
+          "landmark": "lm_tower_01_v1",
+          "prop": "pr_neutral_03_v1"
+        },
+        {
+          "base": "body_woodland_01_v1",
+          "landmark": "lm_hut_01_v1",
+          "prop": "pr_neutral_05_v1"
+        },
+        {
+          "base": "body_meadow_01_v1",
+          "landmark": "lm_monument_01_v1",
+          "prop": "pr_neutral_08_v1"
+        },
+        {
+          "base": "body_stone-town_01_v1",
+          "landmark": "lm_house_01_v1",
+          "prop": "pr_neutral_03_v1"
+        }
+      ],
+      "signature": {
+        "landmark": "lm_house_01_v1",
+        "stops": [
+          1,
+          6
+        ]
+      }
     },
     "food-market": {
       "id": "food-market",
@@ -630,7 +708,46 @@
         "pr_neutral_02_v1"
       ],
       "sky": "sky_warm_01_v1",
-      "backdrop": "bd_food-market_01_v1"
+      "backdrop": "bd_food-market_01_v1",
+      "sequence": [
+        {
+          "base": "body_stone-town_01_v1",
+          "landmark": "lm_hut_01_v1",
+          "prop": "pr_neutral_05_v1"
+        },
+        {
+          "base": "body_shore_01_v1",
+          "landmark": "lm_house_01_v1",
+          "prop": "pr_neutral_06_v1"
+        },
+        {
+          "base": "body_woodland_01_v1",
+          "landmark": "lm_monument_01_v1",
+          "prop": "pr_neutral_02_v1"
+        },
+        {
+          "base": "body_meadow_01_v1",
+          "landmark": "lm_hut_01_v1",
+          "prop": "pr_neutral_06_v1"
+        },
+        {
+          "base": "body_shore_01_v1",
+          "landmark": "lm_tower_01_v1",
+          "prop": "pr_neutral_05_v1"
+        },
+        {
+          "base": "body_woodland_01_v1",
+          "landmark": "lm_hut_01_v1",
+          "prop": "pr_neutral_02_v1"
+        }
+      ],
+      "signature": {
+        "landmark": "lm_hut_01_v1",
+        "stops": [
+          1,
+          6
+        ]
+      }
     },
     "festival-plaza": {
       "id": "festival-plaza",
@@ -649,7 +766,46 @@
         "pr_neutral_07_v1"
       ],
       "sky": "sky_sunset_01_v1",
-      "backdrop": "bd_festival-plaza_01_v1"
+      "backdrop": "bd_festival-plaza_01_v1",
+      "sequence": [
+        {
+          "base": "body_woodland_01_v1",
+          "landmark": "lm_monument_01_v1",
+          "prop": "pr_neutral_06_v1"
+        },
+        {
+          "base": "body_stone-town_01_v1",
+          "landmark": "lm_tower_01_v1",
+          "prop": "pr_neutral_02_v1"
+        },
+        {
+          "base": "body_meadow_01_v1",
+          "landmark": "lm_hut_01_v1",
+          "prop": "pr_neutral_07_v1"
+        },
+        {
+          "base": "body_shore_01_v1",
+          "landmark": "lm_monument_01_v1",
+          "prop": "pr_neutral_06_v1"
+        },
+        {
+          "base": "body_stone-town_01_v1",
+          "landmark": "lm_house_01_v1",
+          "prop": "pr_neutral_02_v1"
+        },
+        {
+          "base": "body_meadow_01_v1",
+          "landmark": "lm_monument_01_v1",
+          "prop": "pr_neutral_07_v1"
+        }
+      ],
+      "signature": {
+        "landmark": "lm_monument_01_v1",
+        "stops": [
+          1,
+          6
+        ]
+      }
     },
     "storybook-library": {
       "id": "storybook-library",
@@ -667,8 +823,47 @@
         "pr_neutral_04_v1",
         "pr_neutral_03_v1"
       ],
-      "sky": "sky_warm_01_v1",
-      "backdrop": "bd_storybook-library_01_v1"
+      "sky": "sky_cool_01_v1",
+      "backdrop": "bd_storybook-library_01_v1",
+      "sequence": [
+        {
+          "base": "body_meadow_01_v1",
+          "landmark": "lm_storybook-library_01_v1",
+          "prop": "pr_neutral_01_v1"
+        },
+        {
+          "base": "body_stone-town_01_v1",
+          "landmark": "lm_house_01_v1",
+          "prop": "pr_neutral_04_v1"
+        },
+        {
+          "base": "body_woodland_01_v1",
+          "landmark": "lm_tower_01_v1",
+          "prop": "pr_neutral_03_v1"
+        },
+        {
+          "base": "body_shore_01_v1",
+          "landmark": "lm_storybook-library_01_v1",
+          "prop": "pr_neutral_01_v1"
+        },
+        {
+          "base": "body_meadow_01_v1",
+          "landmark": "lm_hut_01_v1",
+          "prop": "pr_neutral_04_v1"
+        },
+        {
+          "base": "body_stone-town_01_v1",
+          "landmark": "lm_storybook-library_01_v1",
+          "prop": "pr_neutral_03_v1"
+        }
+      ],
+      "signature": {
+        "landmark": "lm_storybook-library_01_v1",
+        "stops": [
+          1,
+          6
+        ]
+      }
     },
     "amphitheater-stage": {
       "id": "amphitheater-stage",
@@ -687,7 +882,46 @@
         "pr_neutral_04_v1"
       ],
       "sky": "sky_sunset_01_v1",
-      "backdrop": "bd_amphitheater-stage_01_v1"
+      "backdrop": "bd_amphitheater-stage_01_v1",
+      "sequence": [
+        {
+          "base": "body_stone-town_01_v1",
+          "landmark": "lm_amphitheater-stage_01_v1",
+          "prop": "pr_neutral_06_v1"
+        },
+        {
+          "base": "body_woodland_01_v1",
+          "landmark": "lm_tower_01_v1",
+          "prop": "pr_neutral_02_v1"
+        },
+        {
+          "base": "body_shore_01_v1",
+          "landmark": "lm_monument_01_v1",
+          "prop": "pr_neutral_04_v1"
+        },
+        {
+          "base": "body_meadow_01_v1",
+          "landmark": "lm_amphitheater-stage_01_v1",
+          "prop": "pr_neutral_06_v1"
+        },
+        {
+          "base": "body_woodland_01_v1",
+          "landmark": "lm_house_01_v1",
+          "prop": "pr_neutral_02_v1"
+        },
+        {
+          "base": "body_shore_01_v1",
+          "landmark": "lm_amphitheater-stage_01_v1",
+          "prop": "pr_neutral_04_v1"
+        }
+      ],
+      "signature": {
+        "landmark": "lm_amphitheater-stage_01_v1",
+        "stops": [
+          1,
+          6
+        ]
+      }
     },
     "media-plaza": {
       "id": "media-plaza",
@@ -706,8 +940,47 @@
         "pr_neutral_08_v1"
       ],
       "sky": "sky_cool_01_v1",
-      "backdrop": "bd_media-plaza_01_v1"
+      "backdrop": "bd_media-plaza_01_v1",
+      "sequence": [
+        {
+          "base": "body_shore_01_v1",
+          "landmark": "lm_media-plaza_01_v1",
+          "prop": "pr_neutral_03_v1"
+        },
+        {
+          "base": "body_meadow_01_v1",
+          "landmark": "lm_tower_01_v1",
+          "prop": "pr_neutral_07_v1"
+        },
+        {
+          "base": "body_woodland_01_v1",
+          "landmark": "lm_media-plaza_01_v1",
+          "prop": "pr_neutral_08_v1"
+        },
+        {
+          "base": "body_stone-town_01_v1",
+          "landmark": "lm_hut_01_v1",
+          "prop": "pr_neutral_03_v1"
+        },
+        {
+          "base": "body_shore_01_v1",
+          "landmark": "lm_house_01_v1",
+          "prop": "pr_neutral_07_v1"
+        },
+        {
+          "base": "body_meadow_01_v1",
+          "landmark": "lm_media-plaza_01_v1",
+          "prop": "pr_neutral_08_v1"
+        }
+      ],
+      "signature": {
+        "landmark": "lm_media-plaza_01_v1",
+        "stops": [
+          1,
+          6
+        ]
+      }
     }
   },
-  "versionNote": "v2 (2026-12-20) is v1 plus additive fields only: islands[*].bbox/rimEdges, seasons, overview, themes. Every v1 value is unchanged."
+  "versionNote": "v2 (2026-12-20) is v1 plus additive fields only: islands[*].bbox/rimEdges, seasons, overview, themes. Every v1 value is unchanged. Themes also carry a 6-stop sequence (base, landmark, prop per stop; the signature landmark is on stops 1 and 6)."
 }
