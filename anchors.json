@@ -142,6 +142,76 @@
         22,
         488
       ]
+    },
+    "body_desert-canyon_01_v1": {
+      "file": "islands/body_desert-canyon_01_v1.webp",
+      "size": [
+        512,
+        512
+      ],
+      "rimY": 157,
+      "landmarkAnchor": [
+        256,
+        183
+      ],
+      "maxFootprintW": 240,
+      "propSlots": [
+        [
+          372,
+          195
+        ]
+      ],
+      "waterfallZone": [
+        40,
+        142,
+        151,
+        354
+      ],
+      "bbox": [
+        16,
+        29,
+        495,
+        482
+      ],
+      "rimEdges": [
+        16,
+        495
+      ]
+    },
+    "body_highland-snow_01_v1": {
+      "file": "islands/body_highland-snow_01_v1.webp",
+      "size": [
+        512,
+        512
+      ],
+      "rimY": 165,
+      "landmarkAnchor": [
+        256,
+        191
+      ],
+      "maxFootprintW": 240,
+      "propSlots": [
+        [
+          372,
+          203
+        ]
+      ],
+      "waterfallZone": [
+        31,
+        150,
+        144,
+        359
+      ],
+      "bbox": [
+        16,
+        23,
+        495,
+        487
+      ],
+      "rimEdges": [
+        16,
+        495
+      ]
     }
   },
   "landmarks": {
@@ -149,13 +219,13 @@
       "width": 512,
       "height": 497,
       "bbox": [
+        20,
         17,
-        16,
-        494,
-        480
+        473,
+        449
       ],
-      "footCx": 267.5,
-      "footY": 480,
+      "footCx": 267.0,
+      "footY": 451,
       "footW": 387,
       "file": "landmarks/lm_amphitheater-stage_01_v1.webp",
       "nativeScaleOnIsland": 0.594
@@ -166,11 +236,11 @@
       "bbox": [
         16,
         16,
-        437,
-        495
+        426,
+        467
       ],
-      "footCx": 224.5,
-      "footY": 495,
+      "footCx": 224.0,
+      "footY": 468,
       "footW": 295,
       "file": "landmarks/lm_house_01_v1.webp",
       "nativeScaleOnIsland": 0.72
@@ -181,11 +251,11 @@
       "bbox": [
         16,
         16,
-        467,
-        495
+        457,
+        466
       ],
-      "footCx": 236.5,
-      "footY": 495,
+      "footCx": 257.5,
+      "footY": 467,
       "footW": 301,
       "file": "landmarks/lm_hut_01_v1.webp",
       "nativeScaleOnIsland": 0.72
@@ -194,13 +264,13 @@
       "width": 413,
       "height": 512,
       "bbox": [
+        21,
         16,
-        16,
-        394,
-        495
+        375,
+        462
       ],
-      "footCx": 202.5,
-      "footY": 495,
+      "footCx": 197.5,
+      "footY": 464,
       "footW": 299,
       "file": "landmarks/lm_media-plaza_01_v1.webp",
       "nativeScaleOnIsland": 0.72
@@ -209,13 +279,13 @@
       "width": 355,
       "height": 512,
       "bbox": [
+        23,
         16,
-        16,
-        326,
-        495
+        309,
+        467
       ],
-      "footCx": 186.0,
-      "footY": 495,
+      "footCx": 178.0,
+      "footY": 469,
       "footW": 276,
       "file": "landmarks/lm_monument_01_v1.webp",
       "nativeScaleOnIsland": 0.72
@@ -224,13 +294,13 @@
       "width": 448,
       "height": 512,
       "bbox": [
+        19,
         17,
-        17,
-        430,
-        495
+        410,
+        464
       ],
-      "footCx": 230.0,
-      "footY": 495,
+      "footCx": 227.5,
+      "footY": 466,
       "footW": 352,
       "file": "landmarks/lm_storybook-library_01_v1.webp",
       "nativeScaleOnIsland": 0.653
@@ -239,16 +309,87 @@
       "width": 332,
       "height": 512,
       "bbox": [
-        25,
+        31,
         16,
-        300,
-        495
+        280,
+        466
       ],
-      "footCx": 165.5,
-      "footY": 495,
+      "footCx": 162.0,
+      "footY": 468,
       "footW": 269,
       "file": "landmarks/lm_tower_01_v1.webp",
       "nativeScaleOnIsland": 0.72
+    },
+    "lm_observatory-dome_01_v1": {
+      "width": 343,
+      "height": 512,
+      "bbox": [
+        22,
+        16,
+        308,
+        488
+      ],
+      "footCx": 165.0,
+      "footY": 488,
+      "footW": 282,
+      "file": "landmarks/lm_observatory-dome_01_v1.webp",
+      "nativeScaleOnIsland": 0.65,
+      "preferredBase": "body_desert-canyon_01_v1"
+    },
+    "lm_harbor-pier_01_v1": {
+      "width": 471,
+      "height": 512,
+      "bbox": [
+        40,
+        16,
+        432,
+        479
+      ],
+      "footCx": 236,
+      "footY": 476,
+      "footW": 346,
+      "file": "landmarks/lm_harbor-pier_01_v1.webp",
+      "nativeScaleOnIsland": 0.67,
+      "anchorOffset": [
+        -12,
+        24
+      ],
+      "preferredBase": "body_shore_01_v1"
+    },
+    "lm_botanical-conservatory_01_v1": {
+      "width": 471,
+      "height": 512,
+      "bbox": [
+        16,
+        16,
+        432,
+        490
+      ],
+      "footCx": 220.0,
+      "footY": 490,
+      "footW": 350,
+      "file": "landmarks/lm_botanical-conservatory_01_v1.webp",
+      "nativeScaleOnIsland": 0.6,
+      "preferredBase": "body_highland-snow_01_v1"
+    },
+    "lm_sports-courtyard_01_v1": {
+      "width": 512,
+      "height": 432,
+      "bbox": [
+        17,
+        16,
+        454,
+        406
+      ],
+      "footCx": 240.0,
+      "footY": 406,
+      "footW": 312,
+      "file": "landmarks/lm_sports-courtyard_01_v1.webp",
+      "nativeScaleOnIsland": 0.58,
+      "anchorOffset": [
+        0,
+        20
+      ]
     }
   },
   "props": {
@@ -449,11 +590,11 @@
             9,
             8,
             220,
-            247
+            172
           ],
-          "footCx": 124.0,
-          "footY": 247,
-          "footW": 61,
+          "footCx": 115.0,
+          "footY": 172,
+          "footW": 158,
           "file": "seasons/se_spring_pr_01_v1.webp",
           "nativeScaleOnIsland": 0.383
         },
@@ -463,12 +604,12 @@
           "bbox": [
             8,
             8,
-            247,
-            188
+            241,
+            180
           ],
-          "footCx": 128.0,
-          "footY": 188,
-          "footW": 65,
+          "footCx": 122.0,
+          "footY": 181,
+          "footW": 112,
           "file": "seasons/se_spring_pr_02_v1.webp",
           "nativeScaleOnIsland": 0.458
         },
@@ -476,7 +617,7 @@
           "width": 512,
           "height": 512,
           "file": "seasons/se_spring_fol_01_v1.webp",
-          "replaces": "body_woodland_01_v1"
+          "overlay": true
         },
         "se_spring_wx_01_v1": {
           "width": 512,
@@ -488,6 +629,180 @@
           "width": 960,
           "height": 540,
           "file": "seasons/se_spring_tint_01_v1.webp"
+        }
+      }
+    },
+    "autumn": {
+      "tint": "se_autumn_tint_01_v1",
+      "weather": "se_autumn_wx_01_v1",
+      "foliage": "se_autumn_fol_01_v1",
+      "props": [
+        "se_autumn_pr_01_v1",
+        "se_autumn_pr_02_v1"
+      ],
+      "pieces": {
+        "se_autumn_pr_01_v1": {
+          "width": 212,
+          "height": 256,
+          "bbox": [
+            8,
+            8,
+            203,
+            244
+          ],
+          "footCx": 100.0,
+          "footY": 245,
+          "footW": 82,
+          "file": "seasons/se_autumn_pr_01_v1.webp",
+          "nativeScaleOnIsland": 0.383
+        },
+        "se_autumn_pr_02_v1": {
+          "width": 256,
+          "height": 180,
+          "bbox": [
+            8,
+            8,
+            242,
+            161
+          ],
+          "footCx": 126.0,
+          "footY": 161,
+          "footW": 118,
+          "file": "seasons/se_autumn_pr_02_v1.webp",
+          "nativeScaleOnIsland": 0.458
+        },
+        "se_autumn_fol_01_v1": {
+          "width": 512,
+          "height": 512,
+          "file": "seasons/se_autumn_fol_01_v1.webp",
+          "overlay": true
+        },
+        "se_autumn_wx_01_v1": {
+          "width": 512,
+          "height": 512,
+          "file": "seasons/se_autumn_wx_01_v1.webp",
+          "tile": 2
+        },
+        "se_autumn_tint_01_v1": {
+          "width": 960,
+          "height": 540,
+          "file": "seasons/se_autumn_tint_01_v1.webp"
+        }
+      }
+    },
+    "winter": {
+      "tint": "se_winter_tint_01_v1",
+      "weather": "se_winter_wx_01_v1",
+      "foliage": "se_winter_fol_01_v1",
+      "props": [
+        "se_winter_pr_01_v1",
+        "se_winter_pr_02_v1"
+      ],
+      "pieces": {
+        "se_winter_pr_01_v1": {
+          "width": 166,
+          "height": 256,
+          "bbox": [
+            8,
+            8,
+            152,
+            246
+          ],
+          "footCx": 82.0,
+          "footY": 246,
+          "footW": 86,
+          "file": "seasons/se_winter_pr_01_v1.webp",
+          "nativeScaleOnIsland": 0.383
+        },
+        "se_winter_pr_02_v1": {
+          "width": 256,
+          "height": 231,
+          "bbox": [
+            8,
+            8,
+            243,
+            217
+          ],
+          "footCx": 132.0,
+          "footY": 217,
+          "footW": 104,
+          "file": "seasons/se_winter_pr_02_v1.webp",
+          "nativeScaleOnIsland": 0.458
+        },
+        "se_winter_fol_01_v1": {
+          "width": 512,
+          "height": 512,
+          "file": "seasons/se_winter_fol_01_v1.webp",
+          "overlay": true
+        },
+        "se_winter_wx_01_v1": {
+          "width": 512,
+          "height": 512,
+          "file": "seasons/se_winter_wx_01_v1.webp",
+          "tile": 2
+        },
+        "se_winter_tint_01_v1": {
+          "width": 960,
+          "height": 540,
+          "file": "seasons/se_winter_tint_01_v1.webp"
+        }
+      }
+    },
+    "festive": {
+      "tint": "se_festive_tint_01_v1",
+      "weather": "se_festive_wx_01_v1",
+      "foliage": "se_festive_fol_01_v1",
+      "props": [
+        "se_festive_pr_01_v1",
+        "se_festive_pr_02_v1"
+      ],
+      "pieces": {
+        "se_festive_pr_01_v1": {
+          "width": 212,
+          "height": 256,
+          "bbox": [
+            8,
+            8,
+            203,
+            244
+          ],
+          "footCx": 115.0,
+          "footY": 245,
+          "footW": 98,
+          "file": "seasons/se_festive_pr_01_v1.webp",
+          "nativeScaleOnIsland": 0.383
+        },
+        "se_festive_pr_02_v1": {
+          "width": 256,
+          "height": 247,
+          "bbox": [
+            8,
+            8,
+            226,
+            235
+          ],
+          "footCx": 115.0,
+          "footY": 236,
+          "footW": 118,
+          "file": "seasons/se_festive_pr_02_v1.webp",
+          "nativeScaleOnIsland": 0.458
+        },
+        "se_festive_fol_01_v1": {
+          "width": 512,
+          "height": 512,
+          "file": "seasons/se_festive_fol_01_v1.webp",
+          "overlay": true
+        },
+        "se_festive_wx_01_v1": {
+          "width": 512,
+          "height": 512,
+          "file": "seasons/se_festive_wx_01_v1.webp",
+          "tile": 2
+        },
+        "se_festive_tint_01_v1": {
+          "width": 960,
+          "height": 540,
+          "file": "seasons/se_festive_tint_01_v1.webp"
         }
       }
     }
@@ -980,7 +1295,239 @@
           6
         ]
       }
+    },
+    "observatory-dome": {
+      "id": "observatory-dome",
+      "kind": "discovery",
+      "name": {
+        "en": "Observatory Dome",
+        "es": "Cúpula del Observatorio"
+      },
+      "base": "body_desert-canyon_01_v1",
+      "landmarks": [
+        "lm_observatory-dome_01_v1"
+      ],
+      "props": [
+        "pr_neutral_03_v1",
+        "pr_neutral_07_v1",
+        "pr_neutral_08_v1"
+      ],
+      "sky": "sky_cool_01_v1",
+      "backdrop": "bd_observatory-dome_01_v1",
+      "sequence": [
+        {
+          "base": "body_desert-canyon_01_v1",
+          "landmark": "lm_observatory-dome_01_v1",
+          "prop": "pr_neutral_03_v1"
+        },
+        {
+          "base": "body_stone-town_01_v1",
+          "landmark": "lm_tower_01_v1",
+          "prop": "pr_neutral_07_v1"
+        },
+        {
+          "base": "body_meadow_01_v1",
+          "landmark": "lm_hut_01_v1",
+          "prop": "pr_neutral_08_v1"
+        },
+        {
+          "base": "body_shore_01_v1",
+          "landmark": "lm_house_01_v1",
+          "prop": "pr_neutral_05_v1"
+        },
+        {
+          "base": "body_woodland_01_v1",
+          "landmark": "lm_monument_01_v1",
+          "prop": "pr_neutral_02_v1"
+        },
+        {
+          "base": "body_highland-snow_01_v1",
+          "landmark": "lm_observatory-dome_01_v1",
+          "prop": "pr_neutral_06_v1"
+        }
+      ],
+      "signature": {
+        "landmark": "lm_observatory-dome_01_v1",
+        "stops": [
+          1,
+          6
+        ]
+      }
+    },
+    "sports-courtyard": {
+      "id": "sports-courtyard",
+      "kind": "discovery",
+      "name": {
+        "en": "Sports Courtyard",
+        "es": "Patio Deportivo"
+      },
+      "base": "body_meadow_01_v1",
+      "landmarks": [
+        "lm_sports-courtyard_01_v1"
+      ],
+      "props": [
+        "pr_neutral_05_v1",
+        "pr_neutral_06_v1",
+        "pr_neutral_02_v1"
+      ],
+      "sky": "sky_warm_01_v1",
+      "backdrop": "bd_sports-courtyard_01_v1",
+      "sequence": [
+        {
+          "base": "body_meadow_01_v1",
+          "landmark": "lm_sports-courtyard_01_v1",
+          "prop": "pr_neutral_05_v1"
+        },
+        {
+          "base": "body_desert-canyon_01_v1",
+          "landmark": "lm_monument_01_v1",
+          "prop": "pr_neutral_06_v1"
+        },
+        {
+          "base": "body_woodland_01_v1",
+          "landmark": "lm_hut_01_v1",
+          "prop": "pr_neutral_02_v1"
+        },
+        {
+          "base": "body_highland-snow_01_v1",
+          "landmark": "lm_tower_01_v1",
+          "prop": "pr_neutral_05_v1"
+        },
+        {
+          "base": "body_shore_01_v1",
+          "landmark": "lm_amphitheater-stage_01_v1",
+          "prop": "pr_neutral_06_v1"
+        },
+        {
+          "base": "body_desert-canyon_01_v1",
+          "landmark": "lm_sports-courtyard_01_v1",
+          "prop": "pr_neutral_02_v1"
+        }
+      ],
+      "signature": {
+        "landmark": "lm_sports-courtyard_01_v1",
+        "stops": [
+          1,
+          6
+        ]
+      }
+    },
+    "harbor-pier": {
+      "id": "harbor-pier",
+      "kind": "discovery",
+      "name": {
+        "en": "Harbor Pier",
+        "es": "Muelle del Puerto"
+      },
+      "base": "body_shore_01_v1",
+      "landmarks": [
+        "lm_harbor-pier_01_v1"
+      ],
+      "props": [
+        "pr_neutral_08_v1",
+        "pr_neutral_03_v1",
+        "pr_neutral_05_v1"
+      ],
+      "sky": "sky_sunset_01_v1",
+      "backdrop": "bd_harbor-pier_01_v1",
+      "sequence": [
+        {
+          "base": "body_shore_01_v1",
+          "landmark": "lm_harbor-pier_01_v1",
+          "prop": "pr_neutral_08_v1"
+        },
+        {
+          "base": "body_highland-snow_01_v1",
+          "landmark": "lm_house_01_v1",
+          "prop": "pr_neutral_03_v1"
+        },
+        {
+          "base": "body_stone-town_01_v1",
+          "landmark": "lm_media-plaza_01_v1",
+          "prop": "pr_neutral_05_v1"
+        },
+        {
+          "base": "body_desert-canyon_01_v1",
+          "landmark": "lm_hut_01_v1",
+          "prop": "pr_neutral_08_v1"
+        },
+        {
+          "base": "body_woodland_01_v1",
+          "landmark": "lm_storybook-library_01_v1",
+          "prop": "pr_neutral_03_v1"
+        },
+        {
+          "base": "body_shore_01_v1",
+          "landmark": "lm_harbor-pier_01_v1",
+          "prop": "pr_neutral_05_v1"
+        }
+      ],
+      "signature": {
+        "landmark": "lm_harbor-pier_01_v1",
+        "stops": [
+          1,
+          6
+        ]
+      }
+    },
+    "botanical-conservatory": {
+      "id": "botanical-conservatory",
+      "kind": "discovery",
+      "name": {
+        "en": "Botanical Conservatory",
+        "es": "Invernadero Botánico"
+      },
+      "base": "body_highland-snow_01_v1",
+      "landmarks": [
+        "lm_botanical-conservatory_01_v1"
+      ],
+      "props": [
+        "pr_neutral_07_v1",
+        "pr_neutral_04_v1",
+        "pr_neutral_03_v1"
+      ],
+      "sky": "sky_warm_01_v1",
+      "backdrop": "bd_botanical-conservatory_01_v1",
+      "sequence": [
+        {
+          "base": "body_highland-snow_01_v1",
+          "landmark": "lm_botanical-conservatory_01_v1",
+          "prop": "pr_neutral_07_v1"
+        },
+        {
+          "base": "body_woodland_01_v1",
+          "landmark": "lm_house_01_v1",
+          "prop": "pr_neutral_04_v1"
+        },
+        {
+          "base": "body_shore_01_v1",
+          "landmark": "lm_storybook-library_01_v1",
+          "prop": "pr_neutral_03_v1"
+        },
+        {
+          "base": "body_desert-canyon_01_v1",
+          "landmark": "lm_tower_01_v1",
+          "prop": "pr_neutral_07_v1"
+        },
+        {
+          "base": "body_stone-town_01_v1",
+          "landmark": "lm_hut_01_v1",
+          "prop": "pr_neutral_04_v1"
+        },
+        {
+          "base": "body_meadow_01_v1",
+          "landmark": "lm_botanical-conservatory_01_v1",
+          "prop": "pr_neutral_03_v1"
+        }
+      ],
+      "signature": {
+        "landmark": "lm_botanical-conservatory_01_v1",
+        "stops": [
+          1,
+          6
+        ]
+      }
     }
   },
-  "versionNote": "v2 (2026-12-20) is v1 plus additive fields only: islands[*].bbox/rimEdges, seasons, overview, themes. Every v1 value is unchanged. Themes also carry a 6-stop sequence (base, landmark, prop per stop; the signature landmark is on stops 1 and 6)."
+  "versionNote": "v2 (2026-12-20) is v1 plus additive fields only: islands[*].bbox/rimEdges, seasons, overview, themes. Every v1 value is unchanged. Themes also carry a 6-stop sequence (base, landmark, prop per stop; the signature landmark is on stops 1 and 6). v2.35 Part 1 (2026-12-22): 2 new island bases (desert-canyon, highland-snow), 4 landmarks (observatory-dome, sports-courtyard, harbor-pier, botanical-conservatory) with per-landmark anchorOffset (native island px added to the base landmarkAnchor: harbor-pier [-12,24], sports-courtyard [0,20]) and preferredBase, 4 themes (kind discovery), 3 more season looks (autumn, winter with an icy cascade, festive) with 8 prop pieces; foliage pieces are overlays drawn on top of every base; the 7 original landmarks and 2 spring props were shadow-cleaned so their bbox / footCx / footY were re-measured (footW and scale unchanged)."
 }

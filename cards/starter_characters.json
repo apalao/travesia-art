@@ -1,6 +1,6 @@
 {
-  "set": "MonLernu character cards 01-12",
-  "status": "staged in the art repo (cards/), not yet wired to a live app build",
+  "set": "MonLernu character cards 01-30",
+  "status": "staged in the art repo (cards/), wired into local MonLernu v2.35 (not published). #01-#12 starter set, #13-#30 Part 2; lore and island themes of Part 2 still need Toni's review.",
   "canvas": "512x720 transparent WebP, no baked text (names, numbers, rarity pills and lore are live HTML)",
   "shared_back": "card_back_base.webp",
   "characters": [
@@ -289,6 +289,438 @@
       "files": {
         "front": "card_12_vesper_silver.webp",
         "silhouette": "sil_12_vesper.webp",
+        "back": "card_back_base.webp"
+      }
+    },
+    {
+      "id": "puffseed",
+      "number": "13",
+      "name": "Puffseed",
+      "rarity": "bronze",
+      "rarity_label_es": "Bronce",
+      "island_theme": {
+        "en": "Windy Meadow",
+        "es": "Pradera del Viento"
+      },
+      "role": {
+        "en": "Dandelion Seed Sprite",
+        "es": "Duende de semilla de diente de león"
+      },
+      "lore": {
+        "en": "Puffseed drifts over the Windy Meadow with its seed parasols and sends friendly wishes floating to every explorer.",
+        "es": "Puffseed flota sobre la Pradera del Viento con sus sombrillas de semillas y envía deseos amables a cada explorador."
+      },
+      "files": {
+        "front": "card_13_puffseed_bronze.webp",
+        "silhouette": "sil_13_puffseed.webp",
+        "back": "card_back_base.webp"
+      }
+    },
+    {
+      "id": "petaloon",
+      "number": "14",
+      "name": "Petaloon",
+      "rarity": "bronze",
+      "rarity_label_es": "Bronce",
+      "island_theme": {
+        "en": "Blossom Sky",
+        "es": "Cielo de Pétalos"
+      },
+      "role": {
+        "en": "Flower-Bud Balloon Sprite",
+        "es": "Duende globo de capullo"
+      },
+      "lore": {
+        "en": "Petaloon floats above the Blossom Sky in its flower-bud balloon and shows young travelers a gentle way across the clouds.",
+        "es": "Petaloon flota sobre el Cielo de Pétalos en su globo de capullo y muestra a los jóvenes viajeros un camino suave entre las nubes."
+      },
+      "files": {
+        "front": "card_14_petaloon_bronze.webp",
+        "silhouette": "sil_14_petaloon.webp",
+        "back": "card_back_base.webp"
+      }
+    },
+    {
+      "id": "inkling",
+      "number": "15",
+      "name": "Inkling",
+      "rarity": "bronze",
+      "rarity_label_es": "Bronce",
+      "island_theme": {
+        "en": "Story Desk Isle",
+        "es": "Isla del Escritorio de Cuentos"
+      },
+      "role": {
+        "en": "Ink-Bottle Sprite",
+        "es": "Duende del tintero"
+      },
+      "lore": {
+        "en": "Inkling bubbles with indigo ink and a feather crest, and loves to be there when a new story begins.",
+        "es": "Inkling burbujea con tinta añil y una pluma en la cabeza, y le encanta estar presente cuando empieza un cuento nuevo."
+      },
+      "files": {
+        "front": "card_15_inkling_bronze.webp",
+        "silhouette": "sil_15_inkling.webp",
+        "back": "card_back_base.webp"
+      }
+    },
+    {
+      "id": "cobbler",
+      "number": "16",
+      "name": "Cobbler",
+      "rarity": "bronze",
+      "rarity_label_es": "Bronce",
+      "island_theme": {
+        "en": "River Stones Isle",
+        "es": "Isla de las Piedras del Río"
+      },
+      "role": {
+        "en": "Pebble-Stack Golem",
+        "es": "Gólem de guijarros apilados"
+      },
+      "lore": {
+        "en": "Cobbler is built from smooth river pebbles and stands patiently on the island, helping friends climb every small step.",
+        "es": "Cobbler está hecho de guijarros lisos de río y espera con paciencia en la isla, ayudando a los amigos a subir cada pequeño escalón."
+      },
+      "files": {
+        "front": "card_16_cobbler_bronze.webp",
+        "silhouette": "sil_16_cobbler.webp",
+        "back": "card_back_base.webp"
+      }
+    },
+    {
+      "id": "twine",
+      "number": "17",
+      "name": "Twine",
+      "rarity": "bronze",
+      "rarity_label_es": "Bronce",
+      "island_theme": {
+        "en": "Cozy Crafts Isle",
+        "es": "Isla de las Manualidades"
+      },
+      "role": {
+        "en": "Yarn-Ball Sprite",
+        "es": "Duende de ovillo de lana"
+      },
+      "lore": {
+        "en": "Twine rolls across the Cozy Crafts Isle trailing a long yarn thread that links every friend it meets.",
+        "es": "Twine rueda por la Isla de las Manualidades dejando un largo hilo de lana que une a cada amigo que encuentra."
+      },
+      "files": {
+        "front": "card_17_twine_bronze.webp",
+        "silhouette": "sil_17_twine.webp",
+        "back": "card_back_base.webp"
+      }
+    },
+    {
+      "id": "tinker",
+      "number": "18",
+      "name": "Tinker",
+      "rarity": "bronze",
+      "rarity_label_es": "Bronce",
+      "island_theme": {
+        "en": "Tea Garden Isle",
+        "es": "Isla del Jardín de Té"
+      },
+      "role": {
+        "en": "Teapot Sprite",
+        "es": "Duende tetera"
+      },
+      "lore": {
+        "en": "Tinker steams happily in the Tea Garden, and the little sprout on its lid grows a bit with every kind word.",
+        "es": "Tinker humea feliz en el Jardín de Té, y el pequeño brote de su tapa crece un poco con cada palabra amable."
+      },
+      "files": {
+        "front": "card_18_tinker_bronze.webp",
+        "silhouette": "sil_18_tinker.webp",
+        "back": "card_back_base.webp"
+      }
+    },
+    {
+      "id": "baffle",
+      "number": "19",
+      "name": "Baffle",
+      "rarity": "bronze",
+      "rarity_label_es": "Bronce",
+      "island_theme": {
+        "en": "Little Lagoon",
+        "es": "Laguna Pequeña"
+      },
+      "role": {
+        "en": "Paper-Boat Sprite",
+        "es": "Duende barquito de papel"
+      },
+      "lore": {
+        "en": "Baffle sails the Little Lagoon in a folded paper hull, with a pressed leaf for a sail, and carries messages between islands.",
+        "es": "Baffle navega por la Laguna Pequeña en su casco de papel plegado, con una hoja prensada como vela, y lleva mensajes entre las islas."
+      },
+      "files": {
+        "front": "card_19_baffle_bronze.webp",
+        "silhouette": "sil_19_baffle.webp",
+        "back": "card_back_base.webp"
+      }
+    },
+    {
+      "id": "geodi",
+      "number": "20",
+      "name": "Geodi",
+      "rarity": "bronze",
+      "rarity_label_es": "Bronce",
+      "island_theme": {
+        "en": "Crystal Hollow",
+        "es": "Hondonada de Cristal"
+      },
+      "role": {
+        "en": "Geode Egg Sprite",
+        "es": "Duende huevo de geoda"
+      },
+      "lore": {
+        "en": "Geodi keeps a pastel crystal heart safe inside its cracked shell and glows softly whenever a friend learns something new.",
+        "es": "Geodi guarda un corazón de cristal pastel dentro de su cáscara agrietada y brilla suavemente cuando un amigo aprende algo nuevo."
+      },
+      "files": {
+        "front": "card_20_geodi_bronze.webp",
+        "silhouette": "sil_20_geodi.webp",
+        "back": "card_back_base.webp"
+      }
+    },
+    {
+      "id": "mistral",
+      "number": "21",
+      "name": "Mistral",
+      "rarity": "bronze",
+      "rarity_label_es": "Bronce",
+      "island_theme": {
+        "en": "Pinwheel Hills",
+        "es": "Colinas de los Molinillos"
+      },
+      "role": {
+        "en": "Pinwheel-Flower Sprite",
+        "es": "Duende flor molinillo"
+      },
+      "lore": {
+        "en": "Mistral spins its petal pinwheel in the breeze and turns every little wind into a cheerful dance.",
+        "es": "Mistral hace girar su molinillo de pétalos con la brisa y convierte cada vientecillo en un baile alegre."
+      },
+      "files": {
+        "front": "card_21_mistral_bronze.webp",
+        "silhouette": "sil_21_mistral.webp",
+        "back": "card_back_base.webp"
+      }
+    },
+    {
+      "id": "nectar",
+      "number": "22",
+      "name": "Nectar",
+      "rarity": "bronze",
+      "rarity_label_es": "Bronce",
+      "island_theme": {
+        "en": "Honey Hollow",
+        "es": "Valle de la Miel"
+      },
+      "role": {
+        "en": "Honeycomb Sprite",
+        "es": "Duende panal"
+      },
+      "lore": {
+        "en": "Nectar hums in the Honey Hollow and shares a golden drop of sweetness with every visitor.",
+        "es": "Nectar canturrea en el Valle de la Miel y comparte una gota dorada de dulzura con cada visitante."
+      },
+      "files": {
+        "front": "card_22_nectar_bronze.webp",
+        "silhouette": "sil_22_nectar.webp",
+        "back": "card_back_base.webp"
+      }
+    },
+    {
+      "id": "lull",
+      "number": "23",
+      "name": "Lull",
+      "rarity": "bronze",
+      "rarity_label_es": "Bronce",
+      "island_theme": {
+        "en": "Dreamy Cloud Bed",
+        "es": "Lecho de Nubes"
+      },
+      "role": {
+        "en": "Crescent-Moon Pillow Sprite",
+        "es": "Duende almohada de luna creciente"
+      },
+      "lore": {
+        "en": "Lull naps on a soft cloud quilt, and its sleepy smile helps every traveler rest before the next adventure.",
+        "es": "Lull duerme sobre una suave colcha de nubes, y su sonrisa soñolienta ayuda a cada viajero a descansar antes de la próxima aventura."
+      },
+      "files": {
+        "front": "card_23_lull_bronze.webp",
+        "silhouette": "sil_23_lull.webp",
+        "back": "card_back_base.webp"
+      }
+    },
+    {
+      "id": "sirocco",
+      "number": "24",
+      "name": "Sirocco",
+      "rarity": "silver",
+      "rarity_label_es": "Plata",
+      "island_theme": {
+        "en": "Sandstone Winds",
+        "es": "Vientos de Arenisca"
+      },
+      "role": {
+        "en": "Sand-and-Wind Spirit",
+        "es": "Espíritu de arena y viento"
+      },
+      "lore": {
+        "en": "Sirocco twirls in ribbons of warm sand and carries the dancing orbs that light the way across the desert islands.",
+        "es": "Sirocco gira en cintas de arena cálida y lleva los orbes danzantes que iluminan el camino por las islas del desierto."
+      },
+      "files": {
+        "front": "card_24_sirocco_silver.webp",
+        "silhouette": "sil_24_sirocco.webp",
+        "back": "card_back_base.webp"
+      }
+    },
+    {
+      "id": "atlas",
+      "number": "25",
+      "name": "Atlas",
+      "rarity": "silver",
+      "rarity_label_es": "Plata",
+      "island_theme": {
+        "en": "Explorers' Harbor",
+        "es": "Puerto de los Exploradores"
+      },
+      "role": {
+        "en": "Celestial World-Bearer Turtle",
+        "es": "Tortuga celeste portadora de mundos"
+      },
+      "lore": {
+        "en": "Atlas carries a tiny sky-island and its glowing constellations on its shell, and slowly guides explorers wherever its brass rings point.",
+        "es": "Atlas lleva una pequeña isla del cielo y sus constelaciones luminosas sobre el caparazón, y guía despacio a los exploradores hacia donde apuntan sus anillos de latón."
+      },
+      "files": {
+        "front": "card_25_atlas_silver.webp",
+        "silhouette": "sil_25_atlas.webp",
+        "back": "card_back_base.webp"
+      }
+    },
+    {
+      "id": "carillon",
+      "number": "26",
+      "name": "Carillon",
+      "rarity": "silver",
+      "rarity_label_es": "Plata",
+      "island_theme": {
+        "en": "Bell Tower Isle",
+        "es": "Isla de la Torre de Campanas"
+      },
+      "role": {
+        "en": "Chime Moth-Owl Spirit",
+        "es": "Espíritu búho-polilla de las campanillas"
+      },
+      "lore": {
+        "en": "Carillon drifts on crystal wings hung with tiny silver bells, and its ribbons of sound let every traveler hear a friendly tune from far away.",
+        "es": "Carillon flota sobre alas de cristal con pequeñas campanillas de plata, y sus cintas de sonido hacen oír a cada viajero una melodía amiga desde lejos."
+      },
+      "files": {
+        "front": "card_26_carillon_silver.webp",
+        "silhouette": "sil_26_carillon.webp",
+        "back": "card_back_base.webp"
+      }
+    },
+    {
+      "id": "kite",
+      "number": "27",
+      "name": "Kite",
+      "rarity": "silver",
+      "rarity_label_es": "Plata",
+      "island_theme": {
+        "en": "Glass Sky",
+        "es": "Cielo de Cristal"
+      },
+      "role": {
+        "en": "Stained-Glass Kite Spirit",
+        "es": "Espíritu de cometa de vidrio"
+      },
+      "lore": {
+        "en": "Kite soars on the high breezes, scattering colored glints from its glass body and tugging its ribbon tail toward new horizons.",
+        "es": "Kite vuela en las brisas altas, esparciendo destellos de colores desde su cuerpo de cristal y tirando de su cola de cinta hacia nuevos horizontes."
+      },
+      "files": {
+        "front": "card_27_kite_silver.webp",
+        "silhouette": "sil_27_kite.webp",
+        "back": "card_back_base.webp"
+      }
+    },
+    {
+      "id": "aurora",
+      "number": "28",
+      "name": "Aurora",
+      "rarity": "silver",
+      "rarity_label_es": "Plata",
+      "island_theme": {
+        "en": "Sky Lights",
+        "es": "Luces del Cielo"
+      },
+      "role": {
+        "en": "Cloud Ribbon Spirit",
+        "es": "Espíritu de cintas de nube"
+      },
+      "lore": {
+        "en": "Aurora glows with crystal and cloud, and its ribbons of light and two golden halos drift softly over the islands to light the way for sleepy travelers.",
+        "es": "Aurora brilla con cristal y nube, y sus cintas de luz y sus dos halos dorados flotan suavemente sobre las islas para guiar a los viajeros somnolientos."
+      },
+      "files": {
+        "front": "card_28_aurora_silver.webp",
+        "silhouette": "sil_28_aurora.webp",
+        "back": "card_back_base.webp"
+      }
+    },
+    {
+      "id": "mirage",
+      "number": "29",
+      "name": "Mirage",
+      "rarity": "gold",
+      "rarity_label_es": "Oro",
+      "island_theme": {
+        "en": "Desert Glass Isle",
+        "es": "Isla del Cristal del Desierto"
+      },
+      "role": {
+        "en": "Legendary Desert-Glass Fox Spirit",
+        "es": "Espíritu zorro legendario de cristal del desierto"
+      },
+      "lore": {
+        "en": "Mirage tiptoes across the desert islands on legs of glass, and its prism ears and shimmering tail paint rainbows and golden sand ribbons for weary travelers.",
+        "es": "Mirage camina de puntillas por las islas del desierto sobre patas de cristal, y sus orejas de prisma y su cola brillante pintan arcoíris y cintas de arena dorada para los viajeros cansados."
+      },
+      "files": {
+        "front": "card_29_mirage_gold.webp",
+        "silhouette": "sil_29_mirage.webp",
+        "back": "card_back_base.webp"
+      }
+    },
+    {
+      "id": "eclipse",
+      "number": "30",
+      "name": "Eclipse",
+      "rarity": "gold",
+      "rarity_label_es": "Oro",
+      "island_theme": {
+        "en": "Sun and Moon Isle",
+        "es": "Isla del Sol y la Luna"
+      },
+      "role": {
+        "en": "Celestial Crescent Stag",
+        "es": "Ciervo celeste de la luna creciente"
+      },
+      "lore": {
+        "en": "Eclipse is the legendary stag of twilight: its grand crescent antlers frame a glowing sun-and-moon halo, and its starry coat and feathered wings keep day and night in gentle balance over every island.",
+        "es": "Eclipse es el ciervo legendario del crepúsculo: sus grandes astas de luna creciente enmarcan un halo brillante de sol y luna, y su pelaje estrellado y sus alas de plumas mantienen en suave equilibrio el día y la noche sobre cada isla."
+      },
+      "files": {
+        "front": "card_30_eclipse_gold.webp",
+        "silhouette": "sil_30_eclipse.webp",
         "back": "card_back_base.webp"
       }
     }

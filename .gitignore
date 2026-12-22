@@ -1,0 +1,14 @@
+# local review / scratch material (never published)
+_part1_raw/
+**/_raw/
+overview_mockup/
+part1_*
+*_contact_sheet*.jpg
+*_station_qa.jpg
+*_backdrops_*clean.jpg
+*_refresh_clean.jpg
+modular_overview_*.jpg
+library_backdrop_full.jpg
+connectors/*_final.png
+__pycache__/
+props/sheet.txt
