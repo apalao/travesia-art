@@ -243,7 +243,7 @@
       "footY": 468,
       "footW": 295,
       "file": "landmarks/lm_house_01_v1.webp",
-      "nativeScaleOnIsland": 0.72
+      "nativeScaleOnIsland": 0.62
     },
     "lm_hut_01_v1": {
       "width": 484,
@@ -258,7 +258,7 @@
       "footY": 467,
       "footW": 301,
       "file": "landmarks/lm_hut_01_v1.webp",
-      "nativeScaleOnIsland": 0.72
+      "nativeScaleOnIsland": 0.62
     },
     "lm_media-plaza_01_v1": {
       "width": 413,
@@ -1438,7 +1438,7 @@
         },
         {
           "base": "body_highland-snow_01_v1",
-          "landmark": "lm_house_01_v1",
+          "landmark": "lm_tower_01_v1",
           "prop": "pr_neutral_03_v1"
         },
         {
