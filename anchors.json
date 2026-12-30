@@ -1636,14 +1636,14 @@
       "propSlots": [
         {
           "prop": "prop_es_guitar_v1",
-          "xPct": 41,
-          "yPct": 76.5,
+          "xPct": 62,
+          "yPct": 80,
           "scale": 0.24
         },
         {
           "prop": "prop_es_terracotta_v1",
-          "xPct": 84.5,
-          "yPct": 61,
+          "xPct": 88,
+          "yPct": 50,
           "scale": 0.24
         }
       ]
@@ -1663,8 +1663,8 @@
         },
         {
           "prop": "prop_es_banner_arch_v1",
-          "xPct": 85,
-          "yPct": 61.5,
+          "xPct": 70,
+          "yPct": 64,
           "scale": 0.25
         }
       ]
@@ -1705,8 +1705,8 @@
         },
         {
           "prop": "prop_es_banner_arch_v1",
-          "xPct": 85,
-          "yPct": 61.5,
+          "xPct": 88,
+          "yPct": 50,
           "scale": 0.25
         }
       ]
